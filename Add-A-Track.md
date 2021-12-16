@@ -1,4 +1,6 @@
-Adding a new track/song to your library is very easy. Once you navigate to the page from the navigation bar, you will see 4 fields in total which ask for different details about a track you want to add. Don't worry if you are not sure about any individual detail, you can still add the track(and come back later to edit the entry, if you wish).
+Adding a new track/song to your library is very easy. Once you navigate to the page from the navigation bar, you will see 4 fields in total which ask for different details about a track you want to add. 
+
+Don't worry if you are not sure about any individual detail, you can still add the track(and come back later to edit the entry, if you wish).
 
 The four details that are asked are:
 
