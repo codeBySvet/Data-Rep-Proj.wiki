@@ -12,5 +12,6 @@ The four details that are asked are:
 
 * Song Cover Art(URL Link)
 
+Once you add all the details and click the final "Add song" button, you will be redirected to your music library.
 
 ![](https://screenshot.click/21-12-yf1yt-132j6.png)
